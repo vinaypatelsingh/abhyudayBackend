@@ -1,0 +1,128 @@
+Candidate Profile: Vinay Patel
+
+Basic Information
+
+Name: Vinay Patel Phone: +91 8770686758 Location: Jabalpur, Madhya
+Pradesh, India Email: vinaypatel898944@gmail.com
+
+Online Profiles: - GitHub - LinkedIn - Portfolio
+
+Professional Title
+
+Full Stack Software Engineer
+
+Professional Summary
+
+Vinay Patel is a Full Stack Software Engineer with 1.5+ years of
+experience building real-world web applications using the MERN stack. He
+works with JavaScript, TypeScript, React, Node.js, and modern SaaS
+architectures. He frequently uses AI-assisted development workflows to
+accelerate development while maintaining clean, scalable, and
+production-ready code.
+
+He has experience building SaaS products, real-time applications, and
+ERP systems. He is comfortable working in Agile environments,
+participating in sprint planning, and making technical decisions across
+both frontend and backend systems.
+
+Core Skills
+
+Programming Languages - JavaScript - TypeScript
+
+Frontend - React - Next.js - Redux Toolkit - Context API
+
+Backend - Node.js - Express.js - REST API Development
+
+Real-Time Technologies - WebRTC - Socket.IO
+
+Database - MongoDB
+
+Other Skills - Authentication systems - API architecture - Caching
+strategies - Git version control - Agile/Scrum workflow
+
+Work Experience
+
+Full Stack Software Engineer
+
+Company: Admix Enterprises Location: Remote (Chandigarh, India)
+Duration: Aug 2025 – Present
+
+Responsibilities: - Developing SaaS platforms using TypeScript, React,
+and Node.js. - Implementing real-time communication using WebRTC and
+Socket.IO. - Designing reusable backend APIs and services. -
+Contributing to multiple SaaS modules. - Participating in sprint
+discussions and team coordination. - Performing basic SEO setup and
+improvements.
+
+Freelance Full Stack Developer (MERN)
+
+Location: Remote Duration: Sep 2024 – Present
+
+Responsibilities: - Building production-ready MERN stack applications. -
+Developing ERP systems for hospitals and hotels. - Implementing
+role-based authentication systems. - Creating AI-based email tools. -
+Managing data and content with Payload CMS. - Using Next.js and
+TypeScript for scalable applications.
+
+Software Engineer Intern
+
+Company: Avijo Location: Remote (Indore, India) Duration: Dec 2024 – Jul
+2025
+
+Responsibilities: - Worked on healthcare platforms integrating
+government APIs (M1, M2, M3). - Developed backend APIs using Node.js and
+Express.js. - Assisted with frontend integrations. - Guided a team of
+5–6 developers. - Participated in sprint planning and task allocation.
+
+React Developer Intern
+
+Company: Celebal Technologies Location: Remote (Jaipur, India) Duration:
+May 2025 – Jun 2025
+
+Responsibilities: - Built React-based applications. - Developed reusable
+UI components. - Applied optimization techniques such as memoization and
+useCallback. - Worked with Redux and Context API.
+
+Projects
+
+YouMe – Real-Time Video Conferencing Platform
+
+Technologies: WebRTC, Socket.IO, React, Node.js
+
+Description: A real-time video conferencing platform enabling
+low-latency peer-to-peer communication.
+
+Key Features: - Peer-to-peer mesh signaling architecture - WebRTC
+audio/video communication - Host-based meeting controls - Session
+persistence - Automatic room cleanup
+
+MusicSuno – Music Streaming Platform
+
+Technologies: Node.js, MongoDB, YouTube API
+
+Description: An ad-free music streaming platform designed to reduce API
+costs through intelligent caching.
+
+Key Features: - MongoDB caching with expiration - Reduced API calls via
+server-side caching - Filtering of low-quality videos - Prioritizing
+official music channels
+
+Forward – Chat Application
+
+Technologies: Socket.IO, React, Node.js
+
+Description: A lightweight real-time chat application supporting private
+messaging and group chats.
+
+Key Features: - Real-time messaging - Group chat functionality - Secure
+user communication - Phone-number-based user discovery
+
+QuickMoney – Peer-to-Peer Micro Loan Platform
+
+Technologies: MERN Stack
+
+Description: A micro-loan platform enabling users to request small loans
+under ₹5000 from nearby users.
+
+Key Features: - Area-based lender discovery - Profile-based matching -
+Direct communication between users

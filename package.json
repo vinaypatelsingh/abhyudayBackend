@@ -1,0 +1,39 @@
+{
+  "name": "bot-rag-backend",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/server.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.45.0",
+    "@google/generative-ai": "^0.24.1",
+    "@langchain/core": "^0.3.80",
+    "@langchain/google-genai": "^0.1.12",
+    "@llamaindex/readers": "^3.1.21",
+    "cors": "^2.8.6",
+    "dns": "^0.2.2",
+    "dotenv": "^17.3.1",
+    "duck-duck-scrape": "^2.2.7",
+    "express": "^5.2.1",
+    "langchain": "^0.3.37",
+    "llamaindex": "^0.12.1",
+    "mongodb": "^7.1.0",
+    "mongoose": "^9.2.4",
+    "multer": "^2.1.1",
+    "zod": "^3.25.28"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^25.3.5",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

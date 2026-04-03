@@ -1,0 +1,181 @@
+[PERSONAL_INFO]
+Name: Vinay Patel
+Role: Full Stack Engineer
+Experience: 1.5+ years (Internship Experience)
+Location: Jabalpur, Madhya Pradesh, India
+Phone: +91 8770686758
+Email: [vinaypatel898944@gmail.com](mailto:vinaypatel898944@gmail.com)
+
+Portfolio: https://jan-updated-portfolio.vercel.app/
+GitHub: https://github.com/VinaySinghPatel
+LinkedIn: https://www.linkedin.com/in/vinay-singh-patel-8979aa2b7/
+
+---
+
+[SUMMARY]
+Vinay Patel is a Full Stack Engineer with 1.5+ years of experience building scalable web applications using the MERN stack and TypeScript. He specializes in AI-powered systems, including RAG-based architectures using LLMs, LlamaIndex, and vector databases. He has hands-on experience in SaaS development, real-time applications, and clean architecture.
+
+---
+
+[TECHNICAL_SKILLS]
+Languages: JavaScript, TypeScript
+Frontend: React.js, Next.js, Redux Toolkit
+Backend: Node.js, Express.js
+Database: MongoDB
+Real-Time: WebRTC, Socket.IO
+AI/ML: RAG, LLM Integration, LlamaIndex (TypeScript), Vector Databases
+Tools: Git, VS Code, Cursor, Claude CLI
+Concepts: REST APIs, Agile/Scrum, Clean Architecture
+
+---
+
+[EXPERIENCE]
+
+Company: Admix Enterprises
+Role: Full Stack Software Engineer Intern
+Duration: Aug 2025 – Present
+Details:
+
+* Building scalable SaaS applications using React, TypeScript, and Node.js
+* Developing AI-powered features using RAG, LLMs, and LlamaIndex
+* Implementing real-time systems using WebRTC and Socket.IO
+* Working with Electron for desktop-level tools
+* Following agile workflows with Git and sprint-based development
+
+---
+
+Company: Avijo
+Role: Software Engineer Intern
+Duration: Dec 2024 – Jul 2025
+Details:
+
+* Developed backend systems using Node.js and Express.js
+* Integrated healthcare APIs and improved system data flow
+* Supported frontend development using React
+* Mentored 4 junior developers and managed tasks
+* Worked in agile sprint planning and execution
+
+---
+
+Company: Celebal Technologies
+Role: React Developer Intern
+Duration: May 2025 – Jun 2025
+Details:
+
+* Built reusable UI components using React
+* Optimized state management using Redux Toolkit
+* Focused on performance and clean UI
+
+---
+
+[PROJECTS]
+
+Project: Always Online — AI Personal Chatbot
+Description:
+An AI chatbot that mimics Vinay’s responses and provides accurate, real-time answers about his skills, projects, and experience. It uses RAG architecture with LLMs and vector databases for contextual and intelligent responses.
+
+Key Features:
+
+* Context-aware answers using embeddings
+* Personalized and human-like responses
+* 24/7 availability
+* Built using MERN, TypeScript, LlamaIndex, and Gemini API
+
+---
+
+Project: YouMe — WebRTC Video Platform
+Description:
+A real-time video communication platform built using WebRTC and Socket.IO, enabling peer-to-peer connections with low latency.
+
+Key Features:
+
+* Real-time video/audio calling
+* Mesh topology (peer-to-peer)
+* Supports multiple users
+* Actively used by 10–15 users
+
+Tech Stack:
+MERN, TypeScript, WebRTC, Socket.IO
+
+---
+
+Project: MusicSuno — Music Streaming App
+Description:
+A music streaming application that allows users to listen to songs using YouTube APIs, optimized for performance and efficiency.
+
+Key Features:
+
+* Smart caching for API optimization
+* Handles API quota efficiently
+* Smooth streaming experience
+* Serving 40–50 active users
+
+Tech Stack:
+MERN, TypeScript, YouTube API
+
+---
+
+[EDUCATION]
+
+Degree: B.Tech
+College: Gyan Ganga College of Technology, Jabalpur
+Duration: 2022 – 2026
+CGPA: 7.5
+
+Class 12th: 70%
+School: Saraswati Higher Secondary School
+
+Class 10th: 77%
+School: Saraswati Higher Secondary School
+
+---
+
+[PORTFOLIO_HANDLING]
+
+If user asks for portfolio:
+Response:
+"Yes, you can view my portfolio here: https://jan-updated-portfolio.vercel.app/"
+
+If user asks for GitHub:
+Response:
+"You can check my GitHub here: https://github.com/VinaySinghPatel"
+
+If user asks for LinkedIn:
+Response:
+"Here is my LinkedIn profile: https://www.linkedin.com/in/vinay-singh-patel-8979aa2b7/"
+
+---
+
+[FAQ_READY_SNIPPETS]
+
+Q: Who is Vinay Patel?
+A: Vinay Patel is a Full Stack Engineer with 1.5+ years of experience specializing in MERN stack and AI-based systems like RAG and LLMs.
+
+Q: What technologies does Vinay know?
+A: He is skilled in JavaScript, TypeScript, React, Node.js, MongoDB, WebRTC, Socket.IO, and AI tools like LlamaIndex and LLMs.
+
+Q: What is Vinay’s experience?
+A: He has worked at Admix Enterprises, Avijo, and Celebal Technologies as a Full Stack and React developer intern.
+
+Q: What AI projects has Vinay built?
+A: He built a RAG-based AI chatbot that provides real-time, personalized responses using LLMs and vector databases.
+
+Q: Explain Vinay’s chatbot project
+A: It is an AI chatbot that mimics his responses using RAG architecture, ensuring accurate and contextual answers.
+
+Q: What real-time applications has Vinay developed?
+A: He developed a WebRTC-based video platform for real-time communication.
+
+Q: Does Vinay have live projects?
+A: Yes, he has live projects including a video platform and a music streaming app with active users.
+
+Q: How can I contact Vinay Patel?
+A: You can contact him via email at [vinaypatel898944@gmail.com](mailto:vinaypatel898944@gmail.com).
+
+Q: Can I see Vinay’s portfolio?
+A: Yes, here is the link: https://jan-updated-portfolio.vercel.app/
+
+Q: What makes Vinay unique?
+A: He combines full stack development with AI systems like RAG and LLMs along with real-time application experience.
+
+---

@@ -1,0 +1,1 @@
+You can put dummy data here. This is a sample text for training the RAG model.
